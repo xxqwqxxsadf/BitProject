@@ -1,0 +1,4 @@
+[32mINFO    [0m utils.logger_util:request_util.py:23 发起url请求：http://101.200.0.217:8080/user/getAuthorInfo
+[32mINFO    [0m utils.logger_util:request_util.py:24 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'params': {'blogId': -11}}
+[32mINFO    [0m utils.logger_util:request_util.py:27 接口相应状态码：200
+[32mINFO    [0m utils.logger_util:request_util.py:28 接口中得到的数据：{"code":"FAIL","errMsg":"博客不存在","data":null}

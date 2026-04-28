@@ -1,0 +1,4 @@
+[32mINFO    [0m utils.logger_util:request_util.py:12 发起url请求：http://101.200.0.217:8080/user/getUserInfo
+[32mINFO    [0m utils.logger_util:request_util.py:13 接口的发送信息：{'params': {'userId': 'string'}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+[32mINFO    [0m utils.logger_util:request_util.py:16 接口相应状态码：200
+[32mINFO    [0m utils.logger_util:request_util.py:18 接口中相应到的数据：{"code":"FAIL","errMsg":"Method parameter 'userId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; For input string: \"string\"","data":null}

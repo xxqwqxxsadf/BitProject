@@ -1,0 +1,4 @@
+[32mINFO    [0m utils.logger_util:request_util.py:23 发起url请求：http://101.200.0.217:8080/blog/add
+[32mINFO    [0m utils.logger_util:request_util.py:24 接口发送的信息：{'json': {'userId': 2, 'title': 'sdfsa', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+[32mINFO    [0m utils.logger_util:request_util.py:27 接口相应状态码：200
+[32mINFO    [0m utils.logger_util:request_util.py:28 接口中得到的数据：{"code":"FAIL","errMsg":"内容不能为空","data":null}

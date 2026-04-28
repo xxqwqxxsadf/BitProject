@@ -1,0 +1,745 @@
+2026-03-28 11:03:05,529 - utils.logger_util - INFO - 发起url请求：
+2026-03-28 11:03:05,530 - utils.logger_util - INFO - __info__
+2026-03-28 11:03:05,530 - utils.logger_util - ERROR - __error__
+2026-03-28 11:06:26,207 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:06:26,208 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 11:06:26,714 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:06:26,714 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 11:06:26,786 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:06:26,786 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 11:06:26,871 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:06:26,871 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 11:06:27,051 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:06:27,051 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 11:06:27,200 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:06:27,201 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 11:06:27,499 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:06:27,499 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 11:06:27,592 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:06:27,592 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 11:07:42,578 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:07:42,578 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 11:07:42,831 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:07:42,831 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 11:08:53,663 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:08:53,663 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 11:08:53,949 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:08:53,950 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 11:10:28,128 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:10:28,128 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 11:10:28,286 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'SUCCESS', 'errMsg': None, 'data': {'userId': 1, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE'}}
+2026-03-28 11:10:28,290 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:10:28,290 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 11:10:28,503 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'SUCCESS', 'errMsg': None, 'data': {'userId': 2, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-28 11:11:19,257 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:11:19,258 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 11:11:19,405 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 11:11:19,405 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户密码错误', 'data': None}
+2026-03-28 11:11:19,408 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:11:19,409 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 11:11:19,489 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 11:11:19,489 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 11:11:19,492 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:11:19,492 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 11:11:19,597 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 11:11:19,598 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '密码长度不能小于5', 'data': None}
+2026-03-28 11:11:19,600 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:11:19,600 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 11:11:19,684 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 11:11:19,684 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 11:11:19,686 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:11:19,686 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 11:11:19,794 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 11:11:19,794 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': 'length must be between 0 and 20', 'data': None}
+2026-03-28 11:11:19,797 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:11:19,797 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 11:11:19,901 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 11:11:19,902 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户密码错误', 'data': None}
+2026-03-28 11:11:19,904 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:11:19,904 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 11:11:20,034 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 11:11:20,034 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'SUCCESS', 'errMsg': None, 'data': {'userId': 1, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE'}}
+2026-03-28 11:11:20,037 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 11:11:20,037 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 11:11:20,163 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 11:11:20,163 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'SUCCESS', 'errMsg': None, 'data': {'userId': 2, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-28 12:17:16,685 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 12:17:16,686 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 12:17:16,766 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 12:17:16,767 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户密码错误', 'data': None}
+2026-03-28 12:17:16,770 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 12:17:16,770 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 12:17:16,864 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 12:17:16,864 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 12:17:16,867 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 12:17:16,867 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 12:17:16,960 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 12:17:16,960 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '密码长度不能小于5', 'data': None}
+2026-03-28 12:17:16,963 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 12:17:16,963 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 12:17:17,066 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 12:17:17,066 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 12:17:17,069 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 12:17:17,069 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 12:17:17,166 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 12:17:17,167 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '密码长度不能小于5', 'data': None}
+2026-03-28 12:17:17,171 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 12:17:17,171 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 12:17:17,285 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 12:17:17,286 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 12:17:17,288 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 12:17:17,289 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 12:17:17,375 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 12:17:17,375 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': 'length must be between 0 and 20', 'data': None}
+2026-03-28 12:17:17,378 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 12:17:17,379 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 12:17:17,464 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 12:17:17,464 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户密码错误', 'data': None}
+2026-03-28 12:17:17,467 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 12:17:17,467 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 12:17:17,566 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 12:17:17,567 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'SUCCESS', 'errMsg': None, 'data': {'userId': 1, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE'}}
+2026-03-28 12:17:17,571 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 12:17:17,571 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 12:17:17,660 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 12:17:17,661 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'SUCCESS', 'errMsg': None, 'data': {'userId': 2, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-28 14:33:50,065 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:33:50,066 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 14:33:50,445 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:33:50,445 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户密码错误', 'data': None}
+2026-03-28 14:33:50,450 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:33:50,450 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 14:33:50,770 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:33:50,771 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 14:33:50,774 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:33:50,775 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 14:33:50,886 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:33:50,887 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '密码长度不能小于5', 'data': None}
+2026-03-28 14:33:50,891 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:33:50,891 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 14:33:51,112 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:33:51,113 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 14:33:51,116 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:33:51,116 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 14:33:51,227 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:33:51,228 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '密码长度不能小于5', 'data': None}
+2026-03-28 14:33:51,231 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:33:51,231 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 14:33:51,376 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:33:51,376 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 14:33:51,380 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:33:51,380 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 14:33:51,500 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:33:51,500 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': 'length must be between 0 and 20', 'data': None}
+2026-03-28 14:33:51,503 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:33:51,503 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 14:33:51,704 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:33:51,704 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户密码错误', 'data': None}
+2026-03-28 14:33:51,707 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:33:51,707 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 14:33:51,819 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:33:51,819 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'SUCCESS', 'errMsg': None, 'data': {'userId': 1, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE'}}
+2026-03-28 14:33:51,822 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:33:51,823 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 14:33:51,954 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:33:51,954 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'SUCCESS', 'errMsg': None, 'data': {'userId': 2, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-28 14:36:40,433 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:36:40,433 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 14:36:40,547 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:36:40,547 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户密码错误', 'data': None}
+2026-03-28 14:36:40,549 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:36:40,550 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 14:36:40,632 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:36:40,632 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 14:36:40,635 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:36:40,635 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 14:36:40,726 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:36:40,727 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '密码长度不能小于5', 'data': None}
+2026-03-28 14:36:40,729 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:36:40,730 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 14:36:40,821 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:36:40,821 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 14:36:40,824 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:36:40,824 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 14:36:40,901 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:36:40,901 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '密码长度不能小于5', 'data': None}
+2026-03-28 14:36:40,903 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:36:40,903 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 14:36:40,984 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:36:40,984 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 14:36:40,986 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:36:40,986 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 14:36:41,067 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:36:41,067 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': 'length must be between 0 and 20', 'data': None}
+2026-03-28 14:36:41,069 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:36:41,070 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 14:36:41,142 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:36:41,142 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户密码错误', 'data': None}
+2026-03-28 14:36:41,145 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:36:41,145 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 14:36:41,231 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:36:41,231 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'SUCCESS', 'errMsg': None, 'data': {'userId': 1, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE'}}
+2026-03-28 14:36:41,234 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:36:41,234 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 14:36:41,399 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:36:41,402 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'SUCCESS', 'errMsg': None, 'data': {'userId': 2, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-28 14:37:18,131 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:37:18,132 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 14:37:18,223 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:37:18,223 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户密码错误', 'data': None}
+2026-03-28 14:37:18,226 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:37:18,227 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 14:37:18,310 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:37:18,311 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 14:37:18,314 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:37:18,314 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 14:37:18,515 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:37:18,515 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '密码长度不能小于5', 'data': None}
+2026-03-28 14:37:18,518 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:37:18,518 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 14:37:18,624 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:37:18,624 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 14:37:18,626 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:37:18,626 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 14:37:18,696 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:37:18,696 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '密码长度不能小于5', 'data': None}
+2026-03-28 14:37:18,698 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:37:18,698 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 14:37:18,814 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:37:18,814 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 14:37:18,817 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:37:18,817 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 14:37:18,898 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:37:18,898 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': 'length must be between 0 and 20', 'data': None}
+2026-03-28 14:37:18,901 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:37:18,901 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 14:37:18,996 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:37:18,997 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户密码错误', 'data': None}
+2026-03-28 14:37:19,000 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:37:19,000 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 14:37:19,093 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:37:19,094 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'SUCCESS', 'errMsg': None, 'data': {'userId': 1, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE'}}
+2026-03-28 14:37:19,096 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:37:19,096 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 14:37:19,216 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:37:19,216 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'SUCCESS', 'errMsg': None, 'data': {'userId': 2, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-28 14:40:28,431 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:40:28,431 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 14:40:29,690 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:40:29,691 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户密码错误', 'data': None}
+2026-03-28 14:40:29,694 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:40:29,694 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 14:40:30,259 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:40:30,260 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 14:40:30,262 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:40:30,262 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 14:40:30,715 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:40:30,715 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '密码长度不能小于5', 'data': None}
+2026-03-28 14:40:30,720 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:40:30,721 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 14:40:31,098 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:40:31,099 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 14:40:31,101 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:40:31,101 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 14:40:31,438 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:40:31,439 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '密码长度不能小于5', 'data': None}
+2026-03-28 14:40:31,444 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:40:31,444 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 14:40:31,778 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:40:31,792 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户不存在', 'data': None}
+2026-03-28 14:40:31,796 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:40:31,796 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 14:40:31,929 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:40:31,930 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': 'length must be between 0 and 20', 'data': None}
+2026-03-28 14:40:31,934 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:40:31,935 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 14:40:32,029 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:40:32,030 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'FAIL', 'errMsg': '用户密码错误', 'data': None}
+2026-03-28 14:40:32,032 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:40:32,032 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 14:40:32,273 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:40:32,273 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'SUCCESS', 'errMsg': None, 'data': {'userId': 1, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE'}}
+2026-03-28 14:40:32,277 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 14:40:32,277 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 14:40:32,360 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 14:40:32,360 - utils.logger_util - INFO - 接口中相应到的数据：{'code': 'SUCCESS', 'errMsg': None, 'data': {'userId': 2, 'token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-28 15:30:35,725 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:30:35,725 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 15:30:35,931 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:30:35,931 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:30:35,935 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:30:35,935 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 15:30:36,121 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:30:36,122 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:30:36,126 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:30:36,126 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 15:30:36,402 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:30:36,403 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:30:36,406 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:30:36,407 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 15:30:36,522 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:30:36,522 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:30:36,525 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:30:36,525 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 15:30:36,817 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:30:36,817 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:30:36,820 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:30:36,820 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 15:30:36,947 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:30:36,947 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:30:36,950 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:30:36,950 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 15:30:37,223 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:30:37,223 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"length must be between 0 and 20","data":null}
+2026-03-28 15:30:37,228 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:30:37,228 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 15:30:37,462 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:30:37,462 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:30:37,468 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:30:37,468 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 15:30:37,686 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:30:37,686 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":1,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE"}}
+2026-03-28 15:30:37,690 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:30:37,690 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 15:30:38,037 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:30:38,037 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":2,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw"}}
+2026-03-28 15:31:44,581 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:31:44,582 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 15:31:44,655 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:31:44,655 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:31:44,659 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:31:44,659 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 15:31:44,762 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:31:44,763 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:31:44,767 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:31:44,767 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 15:31:44,843 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:31:44,843 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:31:44,847 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:31:44,847 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 15:31:44,897 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:31:44,898 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:31:44,900 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:31:44,900 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 15:31:44,967 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:31:44,967 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:31:44,970 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:31:44,970 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 15:31:45,048 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:31:45,048 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:31:45,052 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:31:45,052 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 15:31:45,123 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:31:45,124 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"length must be between 0 and 20","data":null}
+2026-03-28 15:31:45,128 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:31:45,128 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 15:31:45,238 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:31:45,239 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:31:45,241 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:31:45,241 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 15:31:45,312 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:31:45,312 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":1,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE"}}
+2026-03-28 15:31:45,315 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:31:45,315 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 15:31:45,384 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:31:45,384 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":2,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw"}}
+2026-03-28 15:32:22,966 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:22,967 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 15:32:23,048 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:23,048 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:32:23,051 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:23,051 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 15:32:23,114 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:23,114 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:32:23,117 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:23,117 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 15:32:23,195 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:23,195 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:32:23,197 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:23,198 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 15:32:23,276 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:23,277 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:32:23,279 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:23,279 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 15:32:23,349 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:23,349 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:32:23,354 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:23,354 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 15:32:23,416 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:23,417 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:32:23,420 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:23,420 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 15:32:23,500 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:23,501 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"length must be between 0 and 20","data":null}
+2026-03-28 15:32:23,504 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:23,505 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 15:32:23,574 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:23,575 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:32:23,579 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:23,580 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 15:32:23,661 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:23,662 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":1,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE"}}
+2026-03-28 15:32:23,667 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:23,667 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 15:32:23,747 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:23,747 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":2,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw"}}
+2026-03-28 15:32:33,026 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:33,026 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 15:32:33,212 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:33,212 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:32:33,216 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:33,216 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 15:32:33,269 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:33,269 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:32:33,271 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:33,272 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 15:32:33,322 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:33,322 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:32:33,325 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:33,325 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 15:32:33,382 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:33,382 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:32:33,385 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:33,385 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 15:32:33,442 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:33,443 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:32:33,446 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:33,446 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 15:32:33,515 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:33,515 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:32:33,517 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:33,518 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 15:32:33,596 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:33,596 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"length must be between 0 and 20","data":null}
+2026-03-28 15:32:33,599 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:33,599 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 15:32:33,683 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:33,683 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:32:33,687 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:33,687 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 15:32:33,761 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:33,761 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":1,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE"}}
+2026-03-28 15:32:33,765 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:32:33,765 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 15:32:33,861 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:32:33,862 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":2,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw"}}
+2026-03-28 15:33:04,739 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:04,740 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 15:33:04,822 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:04,822 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:33:04,827 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:04,828 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 15:33:04,888 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:04,888 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:33:04,891 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:04,891 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 15:33:04,956 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:04,956 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:33:04,959 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:04,959 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 15:33:05,049 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:05,049 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:33:05,052 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:05,052 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 15:33:05,147 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:05,147 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:33:05,150 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:05,150 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 15:33:05,227 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:05,227 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:33:05,231 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:05,231 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 15:33:05,297 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:05,297 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"length must be between 0 and 20","data":null}
+2026-03-28 15:33:05,300 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:05,300 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 15:33:05,376 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:05,376 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:33:05,380 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:05,380 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 15:33:05,428 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:05,428 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":1,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE"}}
+2026-03-28 15:33:05,433 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:05,433 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 15:33:05,514 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:05,514 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":2,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw"}}
+2026-03-28 15:33:14,440 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:14,440 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 15:33:14,522 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:14,522 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:33:14,525 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:14,525 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 15:33:14,601 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:14,601 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:33:14,604 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:14,604 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 15:33:14,677 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:14,677 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:33:14,681 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:14,681 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 15:33:14,745 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:14,746 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:33:14,750 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:14,750 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 15:33:14,816 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:14,816 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:33:14,820 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:14,820 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 15:33:14,875 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:14,875 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:33:14,879 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:14,879 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 15:33:14,937 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:14,937 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"length must be between 0 and 20","data":null}
+2026-03-28 15:33:14,939 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:14,940 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 15:33:15,013 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:15,013 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:33:15,016 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:15,016 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 15:33:15,075 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:15,075 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":1,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE"}}
+2026-03-28 15:33:15,078 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:33:15,078 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 15:33:15,153 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:33:15,154 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":2,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw"}}
+2026-03-28 15:34:24,708 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:34:24,708 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 15:34:24,764 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:34:24,765 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:34:24,768 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:34:24,768 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 15:34:24,844 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:34:24,845 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:34:24,851 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:34:24,851 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 15:34:24,923 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:34:24,924 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:34:24,929 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:34:24,929 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 15:34:25,020 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:34:25,020 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:34:25,023 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:34:25,023 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 15:34:25,071 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:34:25,072 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:34:25,074 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:34:25,074 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 15:34:25,138 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:34:25,139 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:34:25,144 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:34:25,144 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 15:34:25,224 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:34:25,224 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"length must be between 0 and 20","data":null}
+2026-03-28 15:34:25,228 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:34:25,228 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 15:34:25,306 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:34:25,306 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:34:25,308 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:34:25,309 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 15:34:25,379 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:34:25,380 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":1,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE"}}
+2026-03-28 15:34:25,384 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:34:25,385 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 15:34:25,444 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:34:25,444 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":2,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw"}}
+2026-03-28 15:40:07,938 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:40:07,938 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 15:40:08,166 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:40:08,166 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:40:08,169 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:40:08,169 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 15:40:08,382 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:40:08,382 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:40:08,385 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:40:08,385 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 15:40:08,616 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:40:08,616 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:40:08,619 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:40:08,619 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 15:40:08,689 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:40:08,690 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:40:08,694 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:40:08,694 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 15:40:08,767 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:40:08,768 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:40:08,772 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:40:08,773 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 15:40:08,861 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:40:08,861 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:40:08,865 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:40:08,866 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 15:40:08,938 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:40:08,938 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"length must be between 0 and 20","data":null}
+2026-03-28 15:40:08,942 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:40:08,942 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 15:40:09,010 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:40:09,011 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:40:09,014 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:40:09,015 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 15:40:09,110 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:40:09,111 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":1,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE"}}
+2026-03-28 15:40:09,248 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:40:09,248 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 15:40:09,307 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:40:09,307 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":2,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw"}}
+2026-03-28 15:41:00,829 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:00,829 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 15:41:00,898 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:00,899 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:41:00,903 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:00,903 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 15:41:00,973 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:00,973 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:41:00,978 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:00,978 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 15:41:01,134 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:01,135 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:41:01,138 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:01,138 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 15:41:01,191 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:01,191 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:41:01,194 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:01,194 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 15:41:01,241 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:01,241 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:41:01,244 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:01,244 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 15:41:01,313 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:01,313 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:41:01,315 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:01,316 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 15:41:01,376 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:01,376 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"length must be between 0 and 20","data":null}
+2026-03-28 15:41:01,379 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:01,379 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 15:41:01,465 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:01,465 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:41:01,470 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:01,470 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 15:41:01,530 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:01,530 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":1,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE"}}
+2026-03-28 15:41:01,534 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:01,541 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 15:41:01,604 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:01,604 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":2,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw"}}
+2026-03-28 15:41:21,481 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:21,481 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 15:41:21,565 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:21,565 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:41:21,570 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:21,571 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 15:41:21,663 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:21,663 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:41:21,666 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:21,666 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 15:41:21,758 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:21,758 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:41:21,760 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:21,760 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 15:41:21,833 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:21,834 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:41:21,837 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:21,837 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 15:41:21,908 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:21,908 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:41:21,911 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:21,911 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 15:41:22,038 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:22,038 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:41:22,041 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:22,041 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 15:41:22,114 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:22,114 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"length must be between 0 and 20","data":null}
+2026-03-28 15:41:22,117 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:22,117 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 15:41:22,176 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:22,176 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:41:22,179 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:22,179 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 15:41:22,235 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:22,236 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":1,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE"}}
+2026-03-28 15:41:22,241 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:22,241 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 15:41:22,355 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:22,356 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":2,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw"}}
+2026-03-28 15:41:59,227 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:59,227 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 15:41:59,302 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:59,302 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:41:59,305 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:59,305 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 15:41:59,381 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:59,382 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:41:59,384 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:59,384 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 15:41:59,453 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:59,453 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:41:59,455 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:59,455 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 15:41:59,519 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:59,520 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:41:59,524 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:59,524 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 15:41:59,582 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:59,583 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 15:41:59,586 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:59,586 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 15:41:59,648 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:59,648 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 15:41:59,651 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:59,651 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 15:41:59,710 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:59,710 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"length must be between 0 and 20","data":null}
+2026-03-28 15:41:59,713 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:59,713 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 15:41:59,792 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:59,792 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 15:41:59,795 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:59,795 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 15:41:59,873 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:59,873 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":1,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE"}}
+2026-03-28 15:41:59,876 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 15:41:59,877 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 15:41:59,926 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 15:41:59,926 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":2,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw"}}
+2026-03-28 16:00:20,978 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 16:00:20,978 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-28 16:00:21,142 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 16:00:21,143 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 16:00:21,146 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 16:00:21,147 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-28 16:00:21,482 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 16:00:21,483 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 16:00:21,485 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 16:00:21,486 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': ''}}
+2026-03-28 16:00:21,712 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 16:00:21,712 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 16:00:21,714 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 16:00:21,715 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-28 16:00:21,879 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 16:00:21,880 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 16:00:21,882 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 16:00:21,882 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-28 16:00:22,055 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 16:00:22,056 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-28 16:00:22,059 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 16:00:22,059 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-28 16:00:22,413 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 16:00:22,413 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-28 16:00:22,417 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 16:00:22,417 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-28 16:00:22,562 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 16:00:22,562 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"length must be between 0 and 20","data":null}
+2026-03-28 16:00:22,564 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 16:00:22,564 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-28 16:00:22,748 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 16:00:22,748 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-28 16:00:22,750 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 16:00:22,751 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-28 16:00:23,178 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 16:00:23,178 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":1,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE"}}
+2026-03-28 16:00:23,181 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-28 16:00:23,182 - utils.logger_util - INFO - 接口的返回信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-28 16:00:23,532 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-28 16:00:23,532 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":2,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw"}}

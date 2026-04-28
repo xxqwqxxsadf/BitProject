@@ -1,0 +1,512 @@
+2026-03-29 18:09:52,800 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:09:52,800 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:09:52,876 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:09:52,876 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:10:53,819 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:10:53,820 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:10:53,879 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:10:53,880 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:13:30,937 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:13:30,937 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:13:31,018 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:13:31,019 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:14:02,532 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:14:02,533 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:14:02,634 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:14:02,634 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:14:45,608 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:14:45,608 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:14:45,685 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:14:45,685 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:15:16,122 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:15:16,122 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:15:16,201 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:15:16,201 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:15:28,739 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:15:28,740 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:15:28,882 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:15:28,882 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:16:51,637 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:16:51,637 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:16:51,848 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:16:51,848 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:17:12,291 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:17:12,291 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:17:12,349 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:17:12,349 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:18:21,457 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:18:21,457 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:18:21,679 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:18:21,680 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:20:09,992 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:20:09,993 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:20:10,197 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:20:10,197 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:21:05,324 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:21:05,325 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:21:05,609 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:21:05,609 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:28:15,918 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:28:15,918 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:28:16,001 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:28:16,002 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:28:16,007 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:28:16,007 - utils.logger_util - INFO - 接口的返回信息：{'header': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:28:53,968 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:28:53,969 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:28:54,200 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:28:54,201 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:28:54,203 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:28:54,203 - utils.logger_util - INFO - 接口的返回信息：{'header': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:29:49,965 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:29:49,965 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:29:50,042 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:29:50,042 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:29:50,045 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:29:50,045 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:29:50,216 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 18:29:50,216 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"}}
+2026-03-29 18:30:12,487 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:30:12,488 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:30:12,608 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:30:12,608 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:30:12,611 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:30:12,611 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:30:12,697 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 18:30:12,697 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"}}
+2026-03-29 18:32:23,769 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:32:23,769 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:32:23,892 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:32:23,892 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:32:23,894 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:32:23,894 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:32:23,990 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 18:32:23,990 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"}}
+2026-03-29 18:33:02,439 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:33:02,440 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:33:02,549 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:33:02,549 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:33:02,551 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:33:02,551 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:33:02,668 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 18:33:02,668 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"}}
+2026-03-29 18:33:02,673 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:33:02,673 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': ''}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:33:02,821 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:33:02,821 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': 'String'}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:33:02,845 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:33:02,845 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': '-1'}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:33:02,869 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:33:02,869 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': '0000000000009'}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:33:39,416 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:33:39,417 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:33:39,496 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:33:39,497 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:33:39,501 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:33:39,501 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:33:39,591 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 18:33:39,592 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"}}
+2026-03-29 18:33:39,598 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:33:39,598 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': ''}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:33:39,749 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:33:39,749 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': 'String'}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:33:39,772 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:33:39,772 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': '-1'}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:33:39,795 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:33:39,795 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': '0000000000009'}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:37:35,469 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:37:35,469 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:37:35,552 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:37:35,552 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:37:35,554 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:37:35,555 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:37:35,626 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 18:37:35,626 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"}}
+2026-03-29 18:37:35,769 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:37:35,770 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': ''}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:37:35,793 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:37:35,793 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': 'String'}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:37:35,818 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:37:35,818 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': '-1'}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:37:35,842 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:37:35,842 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': '0000000000009'}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:41:57,013 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:41:57,014 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:41:57,101 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:41:57,101 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:41:57,104 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:41:57,104 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:41:57,209 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 18:41:57,210 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"}}
+2026-03-29 18:41:57,360 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:41:57,360 - utils.logger_util - INFO - 接口的返回信息：{'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:41:57,383 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:41:57,383 - utils.logger_util - INFO - 接口的返回信息：{'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:41:57,406 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:41:57,406 - utils.logger_util - INFO - 接口的返回信息：{'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:41:57,428 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:41:57,429 - utils.logger_util - INFO - 接口的返回信息：{'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:46:53,469 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:46:53,470 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:46:53,564 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:46:53,565 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:46:53,568 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:46:53,569 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:46:53,653 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 18:46:53,654 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"}}
+2026-03-29 18:46:53,824 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:46:53,824 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': ''}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:46:53,847 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:46:53,848 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': 'String'}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:47:38,011 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:47:38,012 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:47:38,079 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:47:38,079 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:47:38,081 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:47:38,082 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:47:38,173 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 18:47:38,173 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"}}
+2026-03-29 18:47:38,316 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:47:38,316 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': ''}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:47:38,341 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:47:38,341 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': 'String'}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:48:56,765 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:48:56,766 - utils.logger_util - INFO - 接口的返回信息：{}
+2026-03-29 18:48:56,851 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:48:56,851 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:48:56,854 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:48:56,854 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:48:56,977 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 18:48:56,977 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"}}
+2026-03-29 18:48:56,981 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:48:56,981 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': ''}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:48:57,131 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:48:57,131 - utils.logger_util - INFO - 接口的返回信息：{'params': {'blogId': 'String'}, 'headers': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}
+2026-03-29 18:52:37,916 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:52:37,916 - utils.logger_util - INFO - 接口的发送信息：{}
+2026-03-29 18:52:38,001 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 18:52:38,002 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 18:52:38,004 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 18:52:38,005 - utils.logger_util - INFO - 接口的发送信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:52:38,100 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 18:52:38,100 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"}}
+2026-03-29 18:52:38,104 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:52:38,104 - utils.logger_util - INFO - 接口的发送信息：{'params': {'blogId': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:52:38,218 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 18:52:38,218 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"参数校验失败","data":null}
+2026-03-29 18:52:38,220 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 18:52:38,221 - utils.logger_util - INFO - 接口的发送信息：{'params': {'blogId': 'String'}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 18:52:38,334 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 18:52:38,335 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Method parameter 'blogId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; For input string: \"String\"","data":null}
+2026-03-29 20:55:24,321 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:55:24,322 - utils.logger_util - INFO - 接口的发送信息：{}
+2026-03-29 20:55:28,162 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 20:55:28,163 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 20:55:28,167 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:55:28,168 - utils.logger_util - INFO - 接口的返回信息：{'data': {'userId': 2, 'title': '', 'content': 'sdfas'}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 20:55:33,350 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:55:33,350 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:55:33,486 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:55:33,486 - utils.logger_util - INFO - 接口的返回信息：{'data': {'userId': 2, 'title': 'sdfsa', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 20:55:35,979 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:55:35,980 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:55:35,993 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:55:35,993 - utils.logger_util - INFO - 接口的返回信息：{'data': {'userId': 2, 'title': '', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 20:55:36,506 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:55:36,506 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:55:36,520 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:55:36,528 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'data': {'userId': 2, 'title': '自动化接口测试——添加链接', 'content': '[百度链接](http://www.baidu.com "百度链接")'}}
+2026-03-29 20:55:36,666 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:55:36,667 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:55:36,681 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:55:36,681 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'data': {'userId': 2, 'title': '自动化接测试———添加博客', 'content': '测试添加'}}
+2026-03-29 20:55:37,024 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:55:37,024 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:55:37,040 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:55:37,041 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'data': {'userId': 2, 'title': '自动化接口测试———添加网页图片', 'content': '##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)'}}
+2026-03-29 20:55:41,779 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:55:41,779 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:56:27,843 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:56:27,844 - utils.logger_util - INFO - 接口的发送信息：{}
+2026-03-29 20:56:28,271 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 20:56:28,271 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 20:56:28,274 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:56:28,274 - utils.logger_util - INFO - 接口的返回信息：{'data': {'userId': 2, 'title': '', 'content': 'sdfas'}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 20:56:29,499 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:56:29,499 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:56:29,633 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:56:29,634 - utils.logger_util - INFO - 接口的返回信息：{'data': {'userId': 2, 'title': 'sdfsa', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 20:56:30,218 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:56:30,218 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:56:30,231 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:56:30,231 - utils.logger_util - INFO - 接口的返回信息：{'data': {'userId': 2, 'title': '', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 20:56:30,435 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:56:30,436 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:56:30,448 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:56:30,448 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'data': {'userId': 2, 'title': '自动化接口测试——添加链接', 'content': '[百度链接](http://www.baidu.com "百度链接")'}}
+2026-03-29 20:56:30,591 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:56:30,591 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:56:30,604 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:56:30,604 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'data': {'userId': 2, 'title': '自动化接测试———添加博客', 'content': '测试添加'}}
+2026-03-29 20:56:30,735 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:56:30,735 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:56:30,750 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:56:30,750 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'data': {'userId': 2, 'title': '自动化接口测试———添加网页图片', 'content': '##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)'}}
+2026-03-29 20:56:31,051 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:56:31,052 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:57:31,523 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:57:31,523 - utils.logger_util - INFO - 接口的发送信息：{}
+2026-03-29 20:57:31,980 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 20:57:31,980 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 20:57:31,982 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:57:31,982 - utils.logger_util - INFO - 接口的返回信息：{'data': {'userId': 2, 'title': '', 'content': 'sdfas'}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 20:57:32,133 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:57:32,133 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:57:32,270 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:57:32,270 - utils.logger_util - INFO - 接口的返回信息：{'data': {'userId': 2, 'title': 'sdfsa', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 20:57:32,620 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:57:32,696 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:57:32,710 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:57:32,710 - utils.logger_util - INFO - 接口的返回信息：{'data': {'userId': 2, 'title': '', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 20:57:32,931 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:57:32,931 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:57:32,944 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:57:32,945 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'data': {'userId': 2, 'title': '自动化接口测试——添加链接', 'content': '[百度链接](http://www.baidu.com "百度链接")'}}
+2026-03-29 20:57:33,298 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:57:33,298 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:57:33,312 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:57:33,312 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'data': {'userId': 2, 'title': '自动化接测试———添加博客', 'content': '测试添加'}}
+2026-03-29 20:57:33,851 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:57:33,851 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 20:57:33,865 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 20:57:33,866 - utils.logger_util - INFO - 接口的返回信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'data': {'userId': 2, 'title': '自动化接口测试———添加网页图片', 'content': '##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)'}}
+2026-03-29 20:57:34,856 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 20:57:34,856 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Required request body is missing: public java.lang.Boolean com.bit.blog.controller.BlogController.addBlog(com.bit.blog.pojo.request.AddBlogRequest)","data":null}
+2026-03-29 21:03:52,760 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:03:52,760 - utils.logger_util - INFO - 接口的发送信息：{}
+2026-03-29 21:03:53,401 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 21:03:53,401 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 21:03:53,404 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:03:53,404 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': '', 'content': 'sdfas'}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:03:53,529 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:03:53,529 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"标题不能为空","data":null}
+2026-03-29 21:03:53,665 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:03:53,665 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': 'sdfsa', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:03:53,768 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:03:53,768 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"内容不能为空","data":null}
+2026-03-29 21:03:53,782 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:03:53,782 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': '', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:03:53,896 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:03:53,896 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"内容不能为空","data":null}
+2026-03-29 21:03:53,910 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:03:53,910 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接口测试——添加链接', 'content': '[百度链接](http://www.baidu.com "百度链接")'}}
+2026-03-29 21:03:54,034 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:03:54,034 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:03:54,058 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:03:54,058 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接测试———添加博客', 'content': '测试添加'}}
+2026-03-29 21:03:54,148 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:03:54,149 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:03:54,157 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:03:54,157 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接口测试———添加网页图片', 'content': '##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)'}}
+2026-03-29 21:03:54,286 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:03:54,286 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:04:28,845 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:04:28,845 - utils.logger_util - INFO - 接口的发送信息：{}
+2026-03-29 21:04:29,212 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 21:04:29,213 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 21:04:29,216 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:04:29,216 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': '', 'content': 'sdfas'}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:04:29,500 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:04:29,500 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"标题不能为空","data":null}
+2026-03-29 21:04:29,506 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:04:29,506 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': 'sdfsa', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:04:29,762 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:04:29,762 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"内容不能为空","data":null}
+2026-03-29 21:04:29,767 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:04:29,767 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': '', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:04:29,841 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:04:29,842 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"内容不能为空","data":null}
+2026-03-29 21:04:29,846 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:04:29,847 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接口测试——添加链接', 'content': '[百度链接](http://www.baidu.com "百度链接")'}}
+2026-03-29 21:04:30,190 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:04:30,190 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:04:30,316 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:04:30,316 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接测试———添加博客', 'content': '测试添加'}}
+2026-03-29 21:04:30,637 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:04:30,638 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:04:30,644 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:04:30,644 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接口测试———添加网页图片', 'content': '##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)'}}
+2026-03-29 21:04:30,857 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:04:30,857 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:05:22,477 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:05:22,477 - utils.logger_util - INFO - 接口的发送信息：{}
+2026-03-29 21:05:22,551 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 21:05:22,551 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 21:05:22,554 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:05:22,554 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': '', 'content': 'sdfas'}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:05:22,879 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:05:22,879 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"标题不能为空","data":null}
+2026-03-29 21:05:22,882 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:05:22,882 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': 'sdfsa', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:05:23,011 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:05:23,011 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"内容不能为空","data":null}
+2026-03-29 21:05:23,014 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:05:23,014 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': '', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:05:23,082 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:05:23,082 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"内容不能为空","data":null}
+2026-03-29 21:05:23,085 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:05:23,085 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接口测试——添加链接', 'content': '[百度链接](http://www.baidu.com "百度链接")'}}
+2026-03-29 21:05:23,227 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:05:23,228 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:05:23,231 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:05:23,231 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接测试———添加博客', 'content': '测试添加'}}
+2026-03-29 21:05:23,334 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:05:23,334 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:05:23,337 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:05:23,337 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接口测试———添加网页图片', 'content': '##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)'}}
+2026-03-29 21:05:23,517 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:05:23,517 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:06:37,332 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:06:37,332 - utils.logger_util - INFO - 接口的发送信息：{}
+2026-03-29 21:06:37,535 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 21:06:37,535 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 21:06:37,539 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:06:37,540 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': '', 'content': 'sdfas'}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:06:37,671 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:06:37,671 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"标题不能为空","data":null}
+2026-03-29 21:06:37,675 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:06:37,675 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': 'sdfsa', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:06:37,730 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:06:37,730 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"内容不能为空","data":null}
+2026-03-29 21:06:37,733 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:06:37,733 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': '', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:06:37,863 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:06:37,863 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"内容不能为空","data":null}
+2026-03-29 21:06:37,866 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:06:37,866 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接口测试——添加链接', 'content': '[百度链接](http://www.baidu.com "百度链接")'}}
+2026-03-29 21:06:38,013 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:06:38,013 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:06:38,016 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:06:38,016 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接测试———添加博客', 'content': '测试添加'}}
+2026-03-29 21:06:38,277 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:06:38,277 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:06:38,280 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:06:38,280 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接口测试———添加网页图片', 'content': '##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)'}}
+2026-03-29 21:06:38,487 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:06:38,487 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:06:38,489 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 21:06:38,490 - utils.logger_util - INFO - 接口的发送信息：{}
+2026-03-29 21:06:38,611 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 21:06:38,612 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 21:06:38,613 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 21:06:38,614 - utils.logger_util - INFO - 接口的发送信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:06:38,686 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:06:38,686 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"}}
+2026-03-29 21:06:38,689 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 21:06:38,689 - utils.logger_util - INFO - 接口的发送信息：{'params': {'blogId': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:06:38,764 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:06:38,764 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"参数校验失败","data":null}
+2026-03-29 21:06:38,766 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 21:06:38,766 - utils.logger_util - INFO - 接口的发送信息：{'params': {'blogId': 'String'}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:06:39,007 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:06:39,007 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Method parameter 'blogId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; For input string: \"String\"","data":null}
+2026-03-29 21:06:39,009 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getList
+2026-03-29 21:06:39,009 - utils.logger_util - INFO - 接口的发送信息：{}
+2026-03-29 21:06:39,159 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 21:06:39,159 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 21:06:39,161 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getList
+2026-03-29 21:06:39,161 - utils.logger_util - INFO - 接口的发送信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:06:39,385 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:06:39,385 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":[{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"},{"id":2,"title":"第⼆篇博客","content":"222我是博客正⽂我是博客正⽂我是博客正⽂","userId":2,"createTime":"2026-03-20"},{"id":3,"title":"大爱仙尊","content":"##在这里写下一篇博客\n#方源\nhello world","userId":1,"createTime":"2026-03-20"},{"id":4,"title":"asdsdfs","content":"##在这里写下一篇博客\n你好","userId":1,"createTime":"2026-03-29"},{"id":5,"title":"添加图片链接","content":"##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)","userId":1,"createTime":"2026-03-29"},{"id":6,"title":"大爱仙尊","content":"博客内容","userId":1,"createTime":"2026-03-29"},{"id":7,"title":"大爱仙尊","content":"博客内容","userId":1,"createTime":"2026-03-29"},{"id":8,"title":"sfasd","content":"##在这里写下一篇博客","userId":1,"createTime":"2026-03-29"},{"id":9,"title":"链接博客","content":"[百度链接](http://www.baidu.com \"百度链接\")","userId":1,"createTime":"2026-03-29"},{"id":10,"title":"sdfsa","content":"sdfas","userId":1,"createTime":"2026-03-29"},{"id":11,"title":"safsaf","content":"sdfas","userId":2,"createTime":"2026-03-29"},{"id":12,"title":"自动化接口测试——添加链接","content":"[百度链接](http://www.baidu.com \"百度链接\")","userId":2,"createTime":"2026-03-29"},{"id":13,"title":"自动化接测试———添加博客","content":"测试添加","userId":2,"createTime":"2026-03-29"},{"id":14,"title":"自动化接口测试———添加网页图片","content":"##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)","userId":2,"createTime":"2026-03-29"},{"id":15,"title":"自动化接口测试——添加链接","content":"[百度链接](http://www.baidu.com \"百度链接\")","userId":2,"createTime":"2026-03-29"},{"id":16,"title":"自动化接测试———添加博客","content":"测试添加","userId":2,"createTime":"2026-03-29"},{"id":17,"title":"自动化接口测试———添加网页图片","content":"##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)","userId":2,"createTime":"2026-03-29"},{"id":18,"title":"自动化接口测试——添加链接","content":"[百度链接](http://www.baidu.com \"百度链接\")","userId":2,"createTime":"2026-03-29"},{"id":19,"title":"自动化接测试———添加博客","content":"测试添加","userId":2,"createTime":"2026-03-29"},{"id":20,"title":"自动化接口测试———添加网页图片","content":"##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)","userId":2,"createTime":"2026-03-29"},{"id":21,"title":"自动化接口测试——添加链接","content":"[百度链接](http://www.baidu.com \"百度链接\")","userId":2,"createTime":"2026-03-29"},{"id":22,"title":"自动化接测试———添加博客","content":"测试添加","userId":2,"createTime":"2026-03-29"},{"id":23,"title":"自动化接口测试———添加网页图片","content":"##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)","userId":2,"createTime":"2026-03-29"}]}
+2026-03-29 21:07:31,502 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:07:31,502 - utils.logger_util - INFO - 接口的发送信息：{}
+2026-03-29 21:07:31,941 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 21:07:31,941 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 21:07:31,944 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:07:31,944 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': '', 'content': 'sdfas'}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:07:32,048 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:32,049 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"标题不能为空","data":null}
+2026-03-29 21:07:32,052 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:07:32,052 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': 'sdfsa', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:07:32,263 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:32,264 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"内容不能为空","data":null}
+2026-03-29 21:07:32,267 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:07:32,267 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userId': 2, 'title': '', 'content': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:07:32,426 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:32,426 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"内容不能为空","data":null}
+2026-03-29 21:07:32,429 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:07:32,429 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接口测试——添加链接', 'content': '[百度链接](http://www.baidu.com "百度链接")'}}
+2026-03-29 21:07:32,616 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:32,616 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:07:32,619 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:07:32,620 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接测试———添加博客', 'content': '测试添加'}}
+2026-03-29 21:07:33,065 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:33,065 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:07:33,071 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/add
+2026-03-29 21:07:33,071 - utils.logger_util - INFO - 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接口测试———添加网页图片', 'content': '##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)'}}
+2026-03-29 21:07:33,206 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:33,206 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
+2026-03-29 21:07:33,209 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 21:07:33,209 - utils.logger_util - INFO - 接口的发送信息：{}
+2026-03-29 21:07:33,293 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 21:07:33,293 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 21:07:33,296 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail?blogId=1
+2026-03-29 21:07:33,297 - utils.logger_util - INFO - 接口的发送信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:07:33,378 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:33,378 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"}}
+2026-03-29 21:07:33,383 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 21:07:33,383 - utils.logger_util - INFO - 接口的发送信息：{'params': {'blogId': ''}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:07:33,551 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:33,551 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"参数校验失败","data":null}
+2026-03-29 21:07:33,555 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getBlogDetail
+2026-03-29 21:07:33,555 - utils.logger_util - INFO - 接口的发送信息：{'params': {'blogId': 'String'}, 'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:07:33,709 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:33,709 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"FAIL","errMsg":"Method parameter 'blogId': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Integer'; For input string: \"String\"","data":null}
+2026-03-29 21:07:33,710 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getList
+2026-03-29 21:07:33,710 - utils.logger_util - INFO - 接口的发送信息：{}
+2026-03-29 21:07:33,819 - utils.logger_util - INFO - 接口相应状态码：401
+2026-03-29 21:07:33,819 - utils.logger_util - INFO - 接口中相应到的数据：
+2026-03-29 21:07:33,823 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/blog/getList
+2026-03-29 21:07:33,823 - utils.logger_util - INFO - 接口的发送信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}}
+2026-03-29 21:07:34,060 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:34,060 - utils.logger_util - INFO - 接口中相应到的数据：{"code":"SUCCESS","errMsg":null,"data":[{"id":1,"title":"第⼀篇博\n客","content":"111我是博客正⽂我是博客正⽂我是博客正⽂","userId":1,"createTime":"2026-03-20"},{"id":2,"title":"第⼆篇博客","content":"222我是博客正⽂我是博客正⽂我是博客正⽂","userId":2,"createTime":"2026-03-20"},{"id":3,"title":"大爱仙尊","content":"##在这里写下一篇博客\n#方源\nhello world","userId":1,"createTime":"2026-03-20"},{"id":4,"title":"asdsdfs","content":"##在这里写下一篇博客\n你好","userId":1,"createTime":"2026-03-29"},{"id":5,"title":"添加图片链接","content":"##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)","userId":1,"createTime":"2026-03-29"},{"id":6,"title":"大爱仙尊","content":"博客内容","userId":1,"createTime":"2026-03-29"},{"id":7,"title":"大爱仙尊","content":"博客内容","userId":1,"createTime":"2026-03-29"},{"id":8,"title":"sfasd","content":"##在这里写下一篇博客","userId":1,"createTime":"2026-03-29"},{"id":9,"title":"链接博客","content":"[百度链接](http://www.baidu.com \"百度链接\")","userId":1,"createTime":"2026-03-29"},{"id":10,"title":"sdfsa","content":"sdfas","userId":1,"createTime":"2026-03-29"},{"id":11,"title":"safsaf","content":"sdfas","userId":2,"createTime":"2026-03-29"},{"id":12,"title":"自动化接口测试——添加链接","content":"[百度链接](http://www.baidu.com \"百度链接\")","userId":2,"createTime":"2026-03-29"},{"id":13,"title":"自动化接测试———添加博客","content":"测试添加","userId":2,"createTime":"2026-03-29"},{"id":14,"title":"自动化接口测试———添加网页图片","content":"##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)","userId":2,"createTime":"2026-03-29"},{"id":15,"title":"自动化接口测试——添加链接","content":"[百度链接](http://www.baidu.com \"百度链接\")","userId":2,"createTime":"2026-03-29"},{"id":16,"title":"自动化接测试———添加博客","content":"测试添加","userId":2,"createTime":"2026-03-29"},{"id":17,"title":"自动化接口测试———添加网页图片","content":"##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)","userId":2,"createTime":"2026-03-29"},{"id":18,"title":"自动化接口测试——添加链接","content":"[百度链接](http://www.baidu.com \"百度链接\")","userId":2,"createTime":"2026-03-29"},{"id":19,"title":"自动化接测试———添加博客","content":"测试添加","userId":2,"createTime":"2026-03-29"},{"id":20,"title":"自动化接口测试———添加网页图片","content":"##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)","userId":2,"createTime":"2026-03-29"},{"id":21,"title":"自动化接口测试——添加链接","content":"[百度链接](http://www.baidu.com \"百度链接\")","userId":2,"createTime":"2026-03-29"},{"id":22,"title":"自动化接测试———添加博客","content":"测试添加","userId":2,"createTime":"2026-03-29"},{"id":23,"title":"自动化接口测试———添加网页图片","content":"##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)","userId":2,"createTime":"2026-03-29"},{"id":24,"title":"自动化接口测试——添加链接","content":"[百度链接](http://www.baidu.com \"百度链接\")","userId":2,"createTime":"2026-03-29"},{"id":25,"title":"自动化接测试———添加博客","content":"测试添加","userId":2,"createTime":"2026-03-29"},{"id":26,"title":"自动化接口测试———添加网页图片","content":"##在这里写下一篇博客![](https://ts4.tc.mm.bing.net/th/id/OIP-C.jigyRidvrSwB6NDjALtFQAHaD_?rs=1&pid=ImgDetMain&o=7&rm=3)","userId":2,"createTime":"2026-03-29"}]}
+2026-03-29 21:07:34,067 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-29 21:07:34,067 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userName': 'zhangsan', 'password': '1111111'}}
+2026-03-29 21:07:34,196 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:34,197 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-29 21:07:34,200 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-29 21:07:34,201 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userName': 'zhang', 'password': '123456'}}
+2026-03-29 21:07:34,608 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:34,608 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-29 21:07:34,613 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-29 21:07:34,613 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userName': '', 'password': ''}}
+2026-03-29 21:07:34,748 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:34,748 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-29 21:07:34,751 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-29 21:07:34,752 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userName': '', 'password': '123456'}}
+2026-03-29 21:07:35,366 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:35,367 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-29 21:07:35,369 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-29 21:07:35,369 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userName': 'zhagnsan', 'password': ''}}
+2026-03-29 21:07:35,630 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:35,630 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"密码长度不能小于5","data":null}
+2026-03-29 21:07:35,633 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-29 21:07:35,633 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userName': 'zhang', 'password': '111111'}}
+2026-03-29 21:07:35,763 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:35,764 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"用户不存在","data":null}
+2026-03-29 21:07:35,767 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-29 21:07:35,767 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userName': 'xiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiaoxiao', 'password': '123456'}}
+2026-03-29 21:07:35,861 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:35,861 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"length must be between 0 and 20","data":null}
+2026-03-29 21:07:35,865 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-29 21:07:35,865 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userName': 'zhangsan', 'password': '111111111111111111111111111111111111111111111111111111111111111111111111'}}
+2026-03-29 21:07:36,066 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:36,066 - utils.logger_util - INFO - 接口中得到的数据：{"code":"FAIL","errMsg":"用户密码错误","data":null}
+2026-03-29 21:07:36,070 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-29 21:07:36,070 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+2026-03-29 21:07:36,389 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:36,389 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":1,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE"}}
+2026-03-29 21:07:36,393 - utils.logger_util - INFO - 发起url请求：http://101.200.0.217:8080/user/login
+2026-03-29 21:07:36,393 - utils.logger_util - INFO - 接口发送的信息：{'json': {'userName': 'lisi', 'password': '123456'}}
+2026-03-29 21:07:36,650 - utils.logger_util - INFO - 接口相应状态码：200
+2026-03-29 21:07:36,651 - utils.logger_util - INFO - 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":2,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw"}}

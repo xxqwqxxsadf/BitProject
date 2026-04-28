@@ -1,0 +1,4 @@
+[32mINFO    [0m utils.logger_util:request_util.py:23 发起url请求：http://101.200.0.217:8080/user/login
+[32mINFO    [0m utils.logger_util:request_util.py:24 接口发送的信息：{'json': {'userName': 'zhangsan', 'password': '123456'}}
+[32mINFO    [0m utils.logger_util:request_util.py:27 接口相应状态码：200
+[32mINFO    [0m utils.logger_util:request_util.py:28 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":{"userId":1,"token":"eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoiemhhbmdzYW4iLCJpZCI6MX0.8GHwbRNe44MuWq-UteQFqZ_-oIc_649gBovAn56XSeE"}}

@@ -1,0 +1,74 @@
+process: 50056
+logo:
+  auto_id: QQMusic.background.head.headLeft.logo
+  control_type: Text
+search:
+  auto_id: QQMusic.background.head.headRight.searchBox.lineEdit
+  control_type: Edit
+skin:
+  auto_id: QQMusic.background.head.headRight.settingBox.skin
+  control_type: Button
+warn:
+  title: 温馨提示
+  control_type: Window
+win_min:
+  auto_id: QQMusic.background.head.headRight.settingBox.min
+  control_type: Button
+win_max:
+  auto_id: QQMusic.background.head.headRight.settingBox.max
+  control_type: Button
+import:
+  auto_id: QQMusic.background.body.bodyRight.controlBox.play2.addLocal
+  control_type: Button
+add_music:
+  title: 添加本地下载音乐
+  control_type: Window
+local_play:
+  auto_id: QQMusic.background.body.bodyLeft.leftBox.myMusic.local
+  control_type: Group
+  play_all:
+    title: 播放全部
+    auto_id: QQMusic.background.body.bodyRight.stackedWidget.localPage.musicPlayBox.playAll.playAllBtn
+    control_type: Button
+  process_line:
+    auto_id: QQMusic.background.body.bodyRight.progressBar.inLine
+    control_type: Custom
+  music_name:
+    auto_id: QQMusic.background.body.bodyRight.controlBox.play1.musicName
+    control_type: Text
+  mode_switch:
+    auto_id: QQMusic.background.body.bodyRight.controlBox.play2.playMode
+    control_type: Button
+  music_list:
+    auto_id: QQMusic.background.body.bodyRight.stackedWidget.localPage.pageMusicList
+    control_type: List
+  local_music:
+    auto_id: QQMusic.background.body.bodyRight.stackedWidget.localPage.PageTittle
+    control_type: Text
+recommend:
+  auto_id: QQMusic.background.body.bodyLeft.leftBox.onlineMusic.rec
+  control_type: Group
+  recommend_txt:
+    auto_id: QQMusic.background.body.bodyRight.stackedWidget.recPage.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_2.recText
+    control_type: Text
+  recommend_today:
+    auto_id: QQMusic.background.body.bodyRight.stackedWidget.recPage.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_2.recMusicText
+    control_type: Text
+  music_support:
+    auto_id: QQMusic.background.body.bodyRight.stackedWidget.recPage.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_2.supplyMusicText
+    control_type: Text
+  scroll_left:
+    auto_id: QQMusic.background.body.bodyRight.stackedWidget.recPage.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_2.recMusicBox.leftPage.btUp
+    control_type: Button
+  recommend_first:
+    auto_id: QQMusic.background.body.bodyRight.stackedWidget.recPage.scrollArea.qt_scrollarea_viewport.scrollAreaWidgetContents_2.recMusicBox.musicContent.recListUp.RecBoxItem.recBoxItemText
+    control_type: Text
+control_play:
+  auto_id: QQMusic.background.body.bodyRight.controlBox.play2.play
+  control_type: Button
+进度:
+  auto_id: QQMusic.background.body.bodyRight.progressBar.outLine
+  control_type: Custom
+# QQMusic.background.body.bodyRight.progressBar.outLine
+process: 43464
+process: 43620

@@ -1,0 +1,4 @@
+[32mINFO    [0m utils.logger_util:request_util.py:12 发起url请求：http://101.200.0.217:8080/blog/add
+[32mINFO    [0m utils.logger_util:request_util.py:13 接口的发送信息：{}
+[32mINFO    [0m utils.logger_util:request_util.py:16 接口相应状态码：401
+[32mINFO    [0m utils.logger_util:request_util.py:18 接口中相应到的数据：

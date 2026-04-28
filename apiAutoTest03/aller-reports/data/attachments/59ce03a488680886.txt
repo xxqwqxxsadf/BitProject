@@ -1,0 +1,4 @@
+[32mINFO    [0m utils.logger_util:request_util.py:23 发起url请求：http://101.200.0.217:8080/blog/add
+[32mINFO    [0m utils.logger_util:request_util.py:24 接口发送的信息：{'headers': {'user_token': 'eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoibGlzaSIsImlkIjoyfQ.zsJnGa-AT0lrTRttsg-5_ykGNk-7n_fRKHq7DOhMipw'}, 'json': {'userId': 2, 'title': '自动化接口测试——添加链接', 'content': '[百度链接](http://www.baidu.com "百度链接")'}}
+[32mINFO    [0m utils.logger_util:request_util.py:27 接口相应状态码：200
+[32mINFO    [0m utils.logger_util:request_util.py:28 接口中得到的数据：{"code":"SUCCESS","errMsg":null,"data":true}
